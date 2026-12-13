@@ -5,3 +5,4 @@ build/
 *.so
 *.o
 .DS_Store
+trained_palette_models/

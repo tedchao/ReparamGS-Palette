@@ -193,7 +193,7 @@ if __name__ == "__main__":
     parser.add_argument("--num_palette", type=int, default=4)
     parser.add_argument("--epochs",      type=int, default=10)
     parser.add_argument("--lambda_pos",     type=float, default=0.5)
-    parser.add_argument("--lambda_compact", type=float, default=0.001,  # this is very sensitive
+    parser.add_argument("--lambda_compact", type=float, default=0.001,  # this is very sensitive. use higher trading more representativeness for reconstruction. just like any palette-based image reconstruction approach.
                         help="base weight for compactness loss (active in first 2/3 of training)")
     parser.add_argument("--compact_ramp_factor", type=float, default=5.0,
                         help="multiplier for lambda_compact at end of training")
