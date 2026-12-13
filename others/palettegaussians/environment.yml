@@ -1,0 +1,23 @@
+name: palettegaussian
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy<2
+  - scipy
+  - scikit-image
+  - matplotlib
+  - pillow
+  - tqdm
+  - plyfile
+  - pip:
+      - "setuptools<81"
+      - torch==2.5.*
+      - torchvision
+      - opencv-python
+      - imageio
+      - imageio-ffmpeg
+      - configargparse
+      - tensorboard
